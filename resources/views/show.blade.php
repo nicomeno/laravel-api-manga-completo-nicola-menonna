@@ -8,7 +8,7 @@
                 <div class="sticky-sidebar">
                     <!-- Manga Cover -->
                     <div class="mb-4">
-                        <img alt="Manga Cover Art" class="manga-cover shadow-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8KAi5bT258ne_4rhGrGOXNWiQtMB4CqXWHIaJPOAFLc4jUWmLkEG_tRKe4fQxgaJpdEbnwy19fWE-V0kP8HVujngsl8-BfrhzXHtDj3IPUT5maABhrTCp3qlxumGiyJN6Lr1baufqcJO6_kYqNP89r4fZHQgqfTO5pOmBZolvgQxSUnRIryPjKnn8pbmENSr5bpKdfbTwlB-q18HMb4br8slwljQdJHx556ixDWyq44LFVXgJLtHUtDw1HX-u9ssUjiENg4kfHFci"/>
+                        <img alt="Manga Cover Art" class="manga-cover shadow-lg" src="{{$anime['images']['jpg']['image_url']}}"/>
                     </div>
                     <!-- Hero CTA -->
                     <div class="d-grid gap-3 mb-4">

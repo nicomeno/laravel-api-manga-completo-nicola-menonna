@@ -12,4 +12,10 @@ class PublicController extends Controller
         // dd($animes);
         return view("welcome", ['animes'=>$animes]);
     }
+
+    public function show($id) {
+        $anime = Http::withOptions(['verify' => false])->get("https://api.jikan.moe/v4/anime/$id")->json()['data'];
+        // dd($anime);
+        return view("show", ["anime"=>$anime]);
+    }
 }
