@@ -191,3 +191,107 @@ body {
 .active .material-symbols-outlined {
     font-variation-settings: 'FILL' 1;
 }
+
+.glass-nav {
+    background: rgba(5, 5, 5, 0.7) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-color);
+}
+.text-primary-custom {
+    color: var(--primary-color) !important;
+}
+.btn-primary-custom {
+    background-color: var(--text-main);
+    color: var(--bg-color);
+    border: none;
+    font-weight: 700;
+}
+.btn-primary-custom:hover {
+    background-color: #ffffff;
+    color: var(--bg-color);
+}
+.btn-outline-custom {
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    font-weight: 700;
+}
+.btn-outline-custom:hover {
+    background-color: var(--surface-color);
+    color: var(--text-main);
+    border-color: var(--text-muted);
+}
+.nav-link-custom {
+    color: var(--text-muted);
+    transition: color 0.3s;
+    text-decoration: none;
+    font-weight: 600;
+}
+.nav-link-custom:hover {
+    color: #ffffff;
+}
+.sticky-sidebar {
+    position: sticky;
+    top: 6rem;
+}
+.chapter-row {
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem;
+    transition: background-color 0.2s;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.chapter-row:hover {
+    background-color: var(--surface-color);
+}
+.chapter-row:hover .chapter-title {
+    color: var(--primary-color);
+}
+.genre-badge {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: 1px solid var(--border-color);
+    padding: 0.35rem 0.75rem;
+    border-radius: 50rem;
+    color: var(--text-main);
+}
+.meta-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 4px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-color);
+}
+.manga-cover {
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    border: 1px solid var(--border-color);
+    width: 100%;
+}
+.mobile-bottom-nav {
+    background: rgba(5, 5, 5, 0.8) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-top: 1px solid var(--border-color);
+}
